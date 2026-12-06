@@ -1,0 +1,40 @@
+{
+  "negocio": "CatálogoGuía Comercial",
+  "descripcion": "Tienda virtual con catálogo amplio de tecnología, hogar y accesorios en Colombia.",
+  "productos": [
+    {
+      "nombre": "Chaqueta Térmica Ligera 200g",
+      "uso": "Clima frío moderado, transpirable",
+      "compatibilidad": "Unisex",
+      "precio": 115000
+    },
+    {
+      "nombre": "Audífonos Pulse X1",
+      "uso": "Llamadas y música diaria, Bluetooth 5.3",
+      "compatibilidad": "Android y iOS",
+      "precio": 89000
+    },
+    {
+      "nombre": "Freidora de Aire A-4L",
+      "uso": "Capacidad 4 litros, ideal para 2 a 3 personas",
+      "compatibilidad": "110V hogar",
+      "precio": 210000
+    },
+    {
+      "nombre": "Freidora de Aire B-6L",
+      "uso": "Capacidad 6 litros, ideal para 4 a 5 personas",
+      "compatibilidad": "110V hogar",
+      "precio": 275000
+    },
+    {
+      "nombre": "Mochila Impermeable 25L",
+      "uso": "Trabajo y estudio, tela antifluido",
+      "compatibilidad": "Portátil hasta 15.6 pulgadas",
+      "precio": 128000
+    }
+  ],
+  "reglas": [
+    "Toda recomendación y cotización es preliminar; la disponibilidad final la confirma un asesor.",
+    "Cambios y devoluciones aplican dentro de los 15 días calendario en empaque original."
+  ]
+}
